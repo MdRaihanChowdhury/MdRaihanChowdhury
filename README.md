@@ -11,27 +11,13 @@
 <br />
 
 <!-- 2. ANIMATED TYPING INTRODUCTION -->
-<a href="https://github.com/MdRaihanChowdhury">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=1100&color=00E5FF&center=true&vCenter=true&width=760&height=42&lines=Full-Stack+Engineer+%7C+Python+%C2%B7+TypeScript+%C2%B7+React;Mobile+Developer+%7C+Flutter+%C2%B7+Dart+%C2%B7+Android;Exploring+Neural+Networks+%26+Applied+AI;Shipping+Real-World+Software+from+Dhaka%2C+BD" alt="Typing introduction" />
-</a>
+<a href="https://github.com/MdRaihanChowdhury"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=1100&color=00E5FF&center=true&vCenter=true&width=760&height=42&lines=Full-Stack+Engineer+%7C+Python+%C2%B7+TypeScript+%C2%B7+React;Mobile+Developer+%7C+Flutter+%C2%B7+Dart+%C2%B7+Android;Exploring+Neural+Networks+%26+Applied+AI;Shipping+Real-World+Software+from+Dhaka%2C+BD" alt="Typing introduction" /></a>
 
 <br />
 
 <!-- 3. PRIMARY ACTIONS & LIVE VISITOR COUNTER -->
 <p align="center">
-  <a href="https://raihanchowdhury404.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_Site-00e5ff?style=for-the-badge&logo=netlify&logoColor=00e5ff&labelColor=0b152b&color=1e293b" alt="Portfolio Website" />
-  </a>
-  &nbsp;
-  <a href="mailto:raihan25kzs@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-8b5cf6?style=for-the-badge&logo=gmail&logoColor=a855f7&labelColor=0b152b&color=1e293b" alt="Email Raihan Chowdhury" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/MdRaihanChowdhury?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-20_Public-3b82f6?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=0b152b&color=1e293b" alt="Public Repositories" />
-  </a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=MdRaihanChowdhury&label=Profile+Views&color=0b152b&style=for-the-badge&labelColor=00e5ff" alt="Live Profile Views Counter" />
+  <a href="https://raihanchowdhury404.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-00e5ff?style=for-the-badge&logo=netlify&logoColor=00e5ff&labelColor=0b152b&color=1e293b" alt="Portfolio Website" /></a>&nbsp;&nbsp;<a href="mailto:raihan25kzs@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-8b5cf6?style=for-the-badge&logo=gmail&logoColor=a855f7&labelColor=0b152b&color=1e293b" alt="Email Raihan Chowdhury" /></a>&nbsp;&nbsp;<a href="https://github.com/MdRaihanChowdhury?tab=repositories"><img src="https://img.shields.io/badge/Repositories-20_Public-3b82f6?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=0b152b&color=1e293b" alt="Public Repositories" /></a>&nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=MdRaihanChowdhury&label=Profile+Views&color=0e7490&style=for-the-badge" alt="Live Profile Views Counter" />
 </p>
 
 </div>
@@ -52,9 +38,7 @@
 
 <!-- GitHub Stats & Top Languages -->
 <p align="center">
-  <img width="48.5%" src="https://github-readme-stats.vercel.app/api?username=MdRaihanChowdhury&show_icons=true&count_private=true&bg_color=060d1f&border_color=1e293b&border_radius=12&title_color=00e5ff&icon_color=8b5cf6&text_color=e2e8f0&ring_color=00e5ff&hide_rank=false" alt="MdRaihanChowdhury GitHub Stats" />
-  &nbsp;
-  <img width="48.5%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MdRaihanChowdhury&layout=compact&langs_count=8&bg_color=060d1f&border_color=1e293b&border_radius=12&title_color=00e5ff&text_color=e2e8f0&hide_progress=false" alt="Top Languages" />
+  <img width="48.5%" valign="top" src="https://github-readme-stats.vercel.app/api?username=MdRaihanChowdhury&show_icons=true&count_private=true&bg_color=060d1f&border_color=1e293b&border_radius=12&title_color=00e5ff&icon_color=8b5cf6&text_color=e2e8f0&ring_color=00e5ff&hide_rank=false" alt="MdRaihanChowdhury GitHub Stats" />&nbsp;&nbsp;<img width="48.5%" valign="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MdRaihanChowdhury&layout=compact&langs_count=8&card_width=467&bg_color=060d1f&border_color=1e293b&border_radius=12&title_color=00e5ff&text_color=e2e8f0&hide_progress=false" alt="Top Languages" />
 </p>
 
 <!-- Contribution Streak -->
@@ -88,33 +72,15 @@
 <div align="center">
 
 <p align="center">
-  <a href="https://github.com/MdRaihanChowdhury/PlayArena">
-    <img width="49%" src="assets/project-playarena.svg" alt="PlayArena — Flutter Turf Booking & Sports Management App" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/MdRaihanChowdhury/CSE470-project-NoteVault">
-    <img width="49%" src="assets/project-notevault.svg" alt="NoteVault — Peer-to-Peer Study Material Exchange Platform" />
-  </a>
+  <a href="https://github.com/MdRaihanChowdhury/PlayArena"><img width="49%" src="assets/project-playarena.svg" alt="PlayArena — Flutter Turf Booking & Sports Management App" /></a>&nbsp;<a href="https://github.com/MdRaihanChowdhury/CSE470-project-NoteVault"><img width="49%" src="assets/project-notevault.svg" alt="NoteVault — Peer-to-Peer Study Material Exchange Platform" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/MdRaihanChowdhury/csmms_cse471_project">
-    <img width="49%" src="assets/project-csmms.svg" alt="CSMMS — Campus Service & Marketplace Management System" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/MdRaihanChowdhury/Multi-Genre-Music-Generation">
-    <img width="49%" src="assets/project-music-gen.svg" alt="Multi-Genre Music Generation — Neural Networks on MIDI" />
-  </a>
+  <a href="https://github.com/MdRaihanChowdhury/csmms_cse471_project"><img width="49%" src="assets/project-csmms.svg" alt="CSMMS — Campus Service & Marketplace Management System" /></a>&nbsp;<a href="https://github.com/MdRaihanChowdhury/Multi-Genre-Music-Generation"><img width="49%" src="assets/project-music-gen.svg" alt="Multi-Genre Music Generation — Neural Networks on MIDI" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/MdRaihanChowdhury/free-bangla-news-summarizer">
-    <img width="49%" src="assets/project-bangla-news.svg" alt="Free Bangla News Summarizer" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/MdRaihanChowdhury/bird-catalog-and-community-website">
-    <img width="49%" src="assets/project-bird-catalog.svg" alt="Bird Catalog and Community Website" />
-  </a>
+  <a href="https://github.com/MdRaihanChowdhury/free-bangla-news-summarizer"><img width="49%" src="assets/project-bangla-news.svg" alt="Free Bangla News Summarizer" /></a>&nbsp;<a href="https://github.com/MdRaihanChowdhury/bird-catalog-and-community-website"><img width="49%" src="assets/project-bird-catalog.svg" alt="Bird Catalog and Community Website" /></a>
 </p>
 
 </div>
@@ -123,10 +89,10 @@
 
 | Project | Stack | Links |
 | :--- | :--- | :--- |
-| **CSMMS** — Campus Service & Marketplace | `JavaScript` · `Python` · `FastAPI` · `PostgreSQL` | [Repo](https://github.com/MdRaihanChowdhury/csmms_cse471_project) |
-| **Free Bangla News Summarizer** | `HTML` · `Python` · `Render` | [Repo](https://github.com/MdRaihanChowdhury/free-bangla-news-summarizer) · [Live Demo](https://free-bangla-news-summarizer.onrender.com/) |
-| **Firebase Auth System** | `React` · `Firebase` · `Vite` | [Repo](https://github.com/MdRaihanChowdhury/Firebase-Authentication-System-React-Firebase-) · [Live Demo](https://firebaseauth24.netlify.app/) |
-| **Find Your Food Recipe** | `JavaScript` · `HTML` · `CSS` | [Repo](https://github.com/MdRaihanChowdhury/dom_project) · [Live Demo](https://findurecipe.netlify.app/) |
+| **CSMMS** | `JS` · `Python` · `FastAPI` · `PostgreSQL` | [Repo](https://github.com/MdRaihanChowdhury/csmms_cse471_project) |
+| **Bangla News Summarizer** | `HTML` · `Python` · `Render` | [Repo](https://github.com/MdRaihanChowdhury/free-bangla-news-summarizer) · [Demo](https://free-bangla-news-summarizer.onrender.com/) |
+| **Firebase Auth System** | `React` · `Firebase` · `Vite` | [Repo](https://github.com/MdRaihanChowdhury/Firebase-Authentication-System-React-Firebase-) · [Demo](https://firebaseauth24.netlify.app/) |
+| **Find Your Food Recipe** | `JS` · `HTML` · `CSS` | [Repo](https://github.com/MdRaihanChowdhury/dom_project) · [Demo](https://findurecipe.netlify.app/) |
 | **Smart Landmarks** | `Dart` · `Kotlin` · `Android` | [Repo](https://github.com/MdRaihanChowdhury/Smart_landmarks_android_project) |
 | **CSE423 Computer Graphics** | `Python` | [Repo](https://github.com/MdRaihanChowdhury/CSE423-Computer-Graphics-) |
 
@@ -156,17 +122,7 @@ Open to collaborating on **full-stack web apps**, **Flutter / Android products**
 
 <br />
 
-<a href="https://raihanchowdhury404.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-raihanchowdhury404.netlify.app-00e5ff?style=for-the-badge&logo=netlify&logoColor=00e5ff&labelColor=0b152b&color=1e293b" alt="Portfolio" />
-</a>
-&nbsp;
-<a href="mailto:raihan25kzs@gmail.com">
-  <img src="https://img.shields.io/badge/Email-raihan25kzs%40gmail.com-8b5cf6?style=for-the-badge&logo=gmail&logoColor=a855f7&labelColor=0b152b&color=1e293b" alt="Email" />
-</a>
-&nbsp;
-<a href="https://github.com/MdRaihanChowdhury">
-  <img src="https://img.shields.io/badge/GitHub-%40MdRaihanChowdhury-3b82f6?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=0b152b&color=1e293b" alt="GitHub" />
-</a>
+<a href="https://raihanchowdhury404.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-raihanchowdhury404.netlify.app-00e5ff?style=for-the-badge&logo=netlify&logoColor=00e5ff&labelColor=0b152b&color=1e293b" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="mailto:raihan25kzs@gmail.com"><img src="https://img.shields.io/badge/Email-raihan25kzs%40gmail.com-8b5cf6?style=for-the-badge&logo=gmail&logoColor=a855f7&labelColor=0b152b&color=1e293b" alt="Email" /></a>&nbsp;&nbsp;<a href="https://github.com/MdRaihanChowdhury"><img src="https://img.shields.io/badge/GitHub-%40MdRaihanChowdhury-3b82f6?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=0b152b&color=1e293b" alt="GitHub" /></a>
 
 <!-- Optional: uncomment and fill in your URLs when ready
 &nbsp;
