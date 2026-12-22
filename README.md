@@ -122,18 +122,7 @@ Open to collaborating on **full-stack web apps**, **Flutter / Android products**
 
 <br />
 
-<a href="https://raihanchowdhury404.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-raihanchowdhury404.netlify.app-00e5ff?style=for-the-badge&logo=netlify&logoColor=00e5ff&labelColor=0b152b&color=1e293b" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="mailto:raihan25kzs@gmail.com"><img src="https://img.shields.io/badge/Email-raihan25kzs%40gmail.com-8b5cf6?style=for-the-badge&logo=gmail&logoColor=a855f7&labelColor=0b152b&color=1e293b" alt="Email" /></a>&nbsp;&nbsp;<a href="https://github.com/MdRaihanChowdhury"><img src="https://img.shields.io/badge/GitHub-%40MdRaihanChowdhury-3b82f6?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=0b152b&color=1e293b" alt="GitHub" /></a>
-
-<!-- Optional: uncomment and fill in your URLs when ready
-&nbsp;
-<a href="https://www.linkedin.com/in/YOUR-HANDLE/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-00e5ff?style=for-the-badge&logo=linkedin&logoColor=00e5ff&labelColor=0b152b&color=1e293b" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="https://x.com/YOUR-HANDLE">
-  <img src="https://img.shields.io/badge/X-Follow-8b5cf6?style=for-the-badge&logo=x&logoColor=a855f7&labelColor=0b152b&color=1e293b" alt="X" />
-</a>
--->
+<a href="https://raihanchowdhury404.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-raihanchowdhury404.netlify.app-00e5ff?style=for-the-badge&logo=netlify&logoColor=00e5ff&labelColor=0b152b&color=1e293b" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/mdraihanchowdhury/"><img src="https://img.shields.io/badge/LinkedIn-mdraihanchowdhury-00e5ff?style=for-the-badge&logo=linkedin&logoColor=00e5ff&labelColor=0b152b&color=1e293b" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:raihan25kzs@gmail.com"><img src="https://img.shields.io/badge/Email-raihan25kzs%40gmail.com-8b5cf6?style=for-the-badge&logo=gmail&logoColor=a855f7&labelColor=0b152b&color=1e293b" alt="Email" /></a>&nbsp;&nbsp;<a href="https://github.com/MdRaihanChowdhury"><img src="https://img.shields.io/badge/GitHub-%40MdRaihanChowdhury-3b82f6?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=0b152b&color=1e293b" alt="GitHub" /></a>
 
 <br /><br />
 
