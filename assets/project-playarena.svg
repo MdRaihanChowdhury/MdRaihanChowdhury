@@ -1,0 +1,37 @@
+<svg width="468" height="192" viewBox="0 0 468 192" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PlayArena">
+  <defs>
+    <linearGradient id="pg_01" x1="0" y1="0" x2="468" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050b18" />
+      <stop offset="100%" stop-color="#0a1228" />
+    </linearGradient>
+    <linearGradient id="top_01" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.1" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="466" height="190" rx="14" fill="url(#pg_01)" stroke="#00e5ff" stroke-opacity="0.34" stroke-width="1.3" />
+  <rect x="20" y="0.6" width="150" height="2.6" rx="1.3" fill="url(#top_01)">
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="3.8s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Subtle corner glow -->
+  <circle cx="430" cy="24" r="72" fill="#00e5ff" fill-opacity="0.06" />
+
+  <!-- Top meta row -->
+  <text x="22" y="32" fill="#00e5ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">PROJECT 01</text>
+  <text x="444" y="33" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">OPEN SRC ↗</text>
+
+  <!-- Title -->
+  <text x="22" y="64" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="20.5" font-weight="700" letter-spacing="0.2">PlayArena</text>
+
+  <!-- Primary language -->
+  <circle cx="28" cy="84" r="4.5" fill="#00b4ab" />
+  <text x="39" y="88" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Dart / Flutter · 100%</text>
+
+  <!-- Description -->
+  <text x="22" y="114" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5">Android sports turf booking &amp; match management app connecting</text>
+  <text x="22" y="133" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5">players, turf owners, and admins with tournaments &amp; leaderboards.</text>
+
+  <!-- Tech pills -->
+  <g transform="translate(22, 148)"><rect width="65" height="22" rx="6" fill="#0d1a35" stroke="#00e5ff" stroke-opacity="0.32" stroke-width="1" /><text x="32.5" y="14.5" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">Flutter</text></g><g transform="translate(94, 148)"><rect width="72" height="22" rx="6" fill="#0d1a35" stroke="#00e5ff" stroke-opacity="0.32" stroke-width="1" /><text x="36.0" y="14.5" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">Firebase</text></g><g transform="translate(173, 148)"><rect width="72" height="22" rx="6" fill="#0d1a35" stroke="#00e5ff" stroke-opacity="0.32" stroke-width="1" /><text x="36.0" y="14.5" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">Riverpod</text></g><g transform="translate(252, 148)"><rect width="72" height="22" rx="6" fill="#0d1a35" stroke="#00e5ff" stroke-opacity="0.32" stroke-width="1" /><text x="36.0" y="14.5" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">GoRouter</text></g><g transform="translate(331, 148)"><rect width="86" height="22" rx="6" fill="#0d1a35" stroke="#00e5ff" stroke-opacity="0.32" stroke-width="1" /><text x="43.0" y="14.5" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">Cloudinary</text></g>
+</svg>

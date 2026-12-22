@@ -1,0 +1,64 @@
+name: Update Activity Graph
+
+on:
+  schedule:
+    # Refresh every 12 hours
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_activity_graph.py"
+      - ".github/workflows/update-activity.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity-update
+  cancel-in-progress: false
+
+jobs:
+  update-graph:
+    name: Generate weekly contribution activity SVG
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate activity graph SVG
+        env:
+          # Optional: add a PROFILE_TOKEN secret (read:user) to include private contributions.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          python scripts/generate_activity_graph.py \
+            --username "${{ github.repository_owner }}" \
+            --output assets/activity-graph.svg
+
+      - name: Commit updated activity graph if changed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add assets/activity-graph.svg
+          if git diff --cached --quiet; then
+            echo "No changes in activity-graph.svg."
+            exit 0
+          fi
+
+          git commit -m "chore(assets): refresh contribution activity graph [skip ci]"
+          git pull --rebase origin main
+          git push origin main

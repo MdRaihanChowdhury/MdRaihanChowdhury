@@ -1,0 +1,70 @@
+<svg width="960" height="260" viewBox="0 0 960 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Terminal profile card for Md. Raihan Chowdhury">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="960" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040814" />
+      <stop offset="100%" stop-color="#090f24" />
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="scanLine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00e5ff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect x="1" y="1" width="958" height="258" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#termClip)">
+    <rect width="960" height="260" rx="14" fill="url(#termBg)" />
+    <!-- Subtle header bar -->
+    <rect width="960" height="36" fill="#0b152b" />
+    <line x1="0" y1="36" x2="960" y2="36" stroke="#1e293b" stroke-width="1" />
+    <circle cx="22" cy="18" r="5" fill="#00e5ff" fill-opacity="0.85" />
+    <circle cx="40" cy="18" r="5" fill="#3b82f6" fill-opacity="0.85" />
+    <circle cx="58" cy="18" r="5" fill="#8b5cf6" fill-opacity="0.85" />
+    <text x="480" y="22" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">raihan@rowdev:~ / profile.json</text>
+    <text x="936" y="22" text-anchor="end" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">● UTF-8 · BASH</text>
+
+    <!-- Gentle vertical shimmer -->
+    <rect x="0" y="-60" width="960" height="60" fill="url(#scanLine)">
+      <animate attributeName="y" values="-60;260" dur="6.5s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Terminal content -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+      <text x="30" y="68" fill="#10b981">raihan@rowdev<tspan fill="#64748b">:</tspan><tspan fill="#38bdf8">~</tspan><tspan fill="#f8fafc">$ cat profile.json</tspan></text>
+
+      <text x="30" y="96" fill="#64748b">{</text>
+      <text x="52" y="118"><tspan fill="#38bdf8">"name"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#a7f3d0">"Md. Raihan Chowdhury"</tspan><tspan fill="#64748b">,</tspan></text>
+      <text x="52" y="140"><tspan fill="#38bdf8">"location"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#a7f3d0">"Dhaka, Bangladesh"</tspan><tspan fill="#64748b">,</tspan></text>
+      <text x="52" y="162"><tspan fill="#38bdf8">"organization"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#a7f3d0">"rowdev"</tspan><tspan fill="#64748b">,</tspan></text>
+      <text x="52" y="184"><tspan fill="#38bdf8">"domains"</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#c4b5fd">"Full-Stack Web"</tspan><tspan fill="#64748b">, </tspan><tspan fill="#c4b5fd">"Flutter / Android"</tspan><tspan fill="#64748b">, </tspan><tspan fill="#c4b5fd">"Applied AI &amp; Neural Networks"</tspan><tspan fill="#94a3b8">],</tspan></text>
+      <text x="52" y="206"><tspan fill="#38bdf8">"public_repos"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#00e5ff">20</tspan><tspan fill="#64748b">,  // original repos (Python, TS, Dart, JS, PHP, Java)</tspan></text>
+      <text x="52" y="228"><tspan fill="#38bdf8">"portfolio"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#a7f3d0">"https://raihanchowdhury404.netlify.app/"</tspan></text>
+      <text x="30" y="246" fill="#64748b">}</text>
+
+      <!-- Right-side mini telemetry block -->
+      <g transform="translate(752, 62)">
+        <rect width="178" height="106" rx="10" fill="#081227" stroke="#00e5ff" stroke-opacity="0.24" stroke-width="1" />
+        <text x="14" y="22" fill="#00e5ff" font-size="10.2" letter-spacing="1.2">QUICK SIGNAL</text>
+        <line x1="14" y1="30" x2="164" y2="30" stroke="#1e293b" stroke-width="1" />
+        <text x="14" y="50" fill="#94a3b8" font-size="11">Tier     <tspan fill="#f8fafc">GitHub Pro</tspan></text>
+        <text x="14" y="70" fill="#94a3b8" font-size="11">Repos    <tspan fill="#00e5ff">20 Original</tspan></text>
+        <text x="14" y="90" fill="#94a3b8" font-size="11">Focus    <tspan fill="#a7f3d0">Shipping</tspan></text>
+      </g>
+
+      <!-- Blinking prompt cursor -->
+      <rect x="752" y="216" width="178" height="26" rx="6" fill="#0b152b" stroke="#8b5cf6" stroke-opacity="0.3" stroke-width="1" />
+      <text x="764" y="233" fill="#c4b5fd" font-size="11">$ status: open</text>
+      <rect x="866" y="222" width="7" height="14" fill="#00e5ff">
+        <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite" />
+      </rect>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="958.5" height="258.5" rx="14" stroke="url(#termBorder)" stroke-width="1.5" fill="none" />
+</svg>

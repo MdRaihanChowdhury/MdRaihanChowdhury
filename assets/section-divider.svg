@@ -1,0 +1,26 @@
+<svg width="960" height="28" viewBox="0 0 960 28" fill="none" xmlns="http://www.w3.org/2000/svg" role="presentation">
+  <defs>
+    <linearGradient id="divLine" x1="0" y1="14" x2="960" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0" />
+      <stop offset="28%" stop-color="#00e5ff" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.85" />
+      <stop offset="72%" stop-color="#3b82f6" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="divPulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#f8fafc" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="24" y1="14" x2="936" y2="14" stroke="url(#divLine)" stroke-width="1.2" />
+  <rect x="-140" y="12.8" width="140" height="2.4" rx="1.2" fill="url(#divPulse)">
+    <animate attributeName="x" values="-140;960" dur="4.4s" repeatCount="indefinite" />
+  </rect>
+  <g transform="translate(480, 14)">
+    <rect x="-5" y="-5" width="10" height="10" transform="rotate(45)" fill="#060d1f" stroke="#00e5ff" stroke-width="1.4" />
+    <circle r="2" fill="#00e5ff">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+</svg>
